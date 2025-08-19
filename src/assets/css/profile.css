@@ -1,0 +1,117 @@
+.qp_services_container {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+
+.qp_service_card {
+    background: #EEF8F2;
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    flex-direction: column;
+    position: relative;
+}
+
+.qp_service_card:hover {
+  transform: translateY(-2px);
+}
+
+.qp_service_icon {
+  width: 64px;
+  height: 64px;
+  background: #42794A;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.qp_service_content {
+  flex: 1;
+}
+
+.qp_service_card .qp_arrow_icon{
+      position: absolute;
+    right: 16px;
+    font-weight: 700;
+}
+
+.qp_service_description {
+  margin: 0;
+}
+
+.qp_arrow_icon {
+  color: #42794A;
+  font-size: 20px;
+}
+
+
+.qp_actions_container {
+  display: grid;
+  gap: 20px;
+}
+
+.qp_actions_section {
+  padding: 24px 32px;
+}
+
+.qp_actions_grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.qp_actions_title{
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.qp_action_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  max-width: 80px;
+}
+
+.qp_action_icon{
+  box-shadow: 0px 0px 20px 0px #0000000D;
+    min-width: 80px;
+    height: 80px;
+    width: 80px;
+    border-radius: 8px;
+}
+
+.qp_action_icon svg{
+  margin: 0 auto;
+  height: 80px;
+  color: #42794A;
+;
+}
+
+
+@media screen and (min-width: 768px) {
+  .qp_services_container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .qp_actions_container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .qp_services_container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

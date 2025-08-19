@@ -1,0 +1,249 @@
+.qp_history_header {
+    margin-bottom: 16px;
+}
+
+.qp_header_left {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 16px;
+    flex-direction: column;
+}
+
+.qp_history_title {
+    margin: 0;
+}
+
+.qp_download_btn {
+    padding: 12px 24px;
+    border: 1px solid #42794A;
+    border-radius: 8px;
+    color: #42794A;
+    background: transparent;
+    font-size: 20px;
+    line-height: 100%;
+    font-weight: 500;
+    cursor: pointer;
+    width: 100%;
+}
+
+.qp_search_wrapper {
+    display: flex;
+    gap: 16px;
+}
+
+.qp_search_container {
+    position: relative;
+    width: 100%;
+}
+
+.qp_search_input {
+    width: 100%;
+    padding: 12px 16px;
+    padding-left: 40px;
+    border: 1px solid #EEEEEE;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.qp_search_icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.qp_filter_btn {
+    padding: 12px;
+    background: #42794A;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.qp_filter_btn svg {
+    color: white;
+    font-size: 24px;
+}
+
+.qp_settlement_info {
+    display: flex;
+    justify-content: space-between;
+    background: #F0FDF4;
+    border: 1px solid #DCFCE7;
+    border-radius: 8px;
+    padding: 16px 24px;
+    margin-bottom: 16px;
+    gap: 16px;
+    flex-direction: column;
+}
+
+.qp_info_content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #166534;
+    font-size: 14px;
+}
+
+.qp_info_content p {
+    margin: 0;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+.qp_info_content p span {
+    font-weight: 700;
+    color: #42794A;
+}
+
+.qp_time_icon {
+    font-size: 34px;
+    min-width: 34px;
+    color: #166534;
+}
+
+
+.qp_settle_btn {
+    padding: 12px 40px;
+    cursor: pointer;
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    justify-content: center;
+}
+
+.qp_transcation_table table {
+    border: 1px solid #EEEEEE;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.qp_transcation_table table tr {
+    border: 1px solid #EEEEEE;
+}
+
+.qp_transcation_table {
+    border-radius: 12px;
+    overflow: auto;
+}
+
+.qp_transcation_table table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+}
+
+.qp_transcation_table table tr:first-child th:first-child {
+    border-top-left-radius: 12px;
+}
+
+.qp_transcation_table table tr:first-child th:last-child {
+    border-top-right-radius: 12px;
+}
+
+.qp_transcation_table table tr:last-child td:first-child {
+    border-bottom-left-radius: 12px;
+}
+
+.qp_transcation_table table tr:last-child td:last-child {
+    border-bottom-right-radius: 12px;
+}
+
+.qp_transcation_table td.flex {
+    min-height: 97px;
+}
+
+.qp_transcation_table table tr td:nth-child(2),
+.qp_transcation_table table tr td:nth-child(3),
+.qp_transcation_table table tr th:nth-child(2),
+.qp_transcation_table table tr th:nth-child(3) {
+    min-width: 150px;
+}
+
+.qp_transcation_table td.flex img {
+    object-fit: contain;
+}
+
+.qp_transcation_table table tr td:nth-child(3) {
+    color: #999999;
+}
+
+.qp_transcation_table table tr td,
+.qp_transcation_table table tr th {
+    padding: 24px 20px;
+}
+
+
+.qp_transcation_table table tr td:nth-child(5) span {
+    color: #EDB823;
+    border: 1px solid #EDB823;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.qp_transcation_table table tr:last-child {
+    border: 0;
+}
+
+.qp_transcation_table table tr td:last-child button {
+    color: #42794A;
+    border-bottom: 1px solid #42794A;
+    background-color: transparent;
+    border-radius: 0;
+    padding: 0;
+
+}
+
+@media screen and (min-width: 768px) {
+    .qp_header_left {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .qp_download_btn {
+        width: auto;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .qp_settlement_info {
+        flex-direction: row;
+    }
+}
+
+button.qp_green_button.qp_settle_btn {
+    width: auto;
+}
+
+.qp_error_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px 0;
+  color: #b91c1c;
+}
+
+.qp_error_text {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.qp_error_retry_btn {
+  background: #22c55e;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}

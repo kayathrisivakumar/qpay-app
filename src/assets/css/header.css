@@ -1,0 +1,46 @@
+header {
+    box-shadow: 0px 5px 20px 0px #0000000D;
+}
+
+.qp_header_container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.qp_header_content{
+        display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+
+.qp_profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.qp_user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+.qp_username{
+    margin: 0;
+}
+
+.qp_username span:first-child {
+    color: #999999;
+}
+
+.qp_username span:last-child {
+    display: block;
+    color: #252525;
+}
